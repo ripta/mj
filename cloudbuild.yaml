@@ -15,3 +15,7 @@ steps:
         make test
 
 timeout: 600s
+
+# The pr-build service account cannot write to the default log bucket.
+options:
+  logging: CLOUD_LOGGING_ONLY
